@@ -1,0 +1,5 @@
+f = open("14_file_02.txt")
+data = f.read()
+print(data)
+print(type(f))
+f.close()
