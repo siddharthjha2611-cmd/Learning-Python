@@ -1,5 +1,5 @@
+import random
 def game():
-    import random
     choices = ["rock","paper","scissor"]
     computer = random.choice(choices)
     you = input("enter your choice: ").lower()
